@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated outputs (re-create with the commands in README.md)
+output/
+out/
+my_results/
+heavy_demo/
+explained/
+calib_images/
+test_images/
+setup_log.txt
+sample_detection.jpg
+charuco_results.zip
+*.zip
+
+# The Kaggle dataset and pictures made from its photos (no licence stated,
+# so they are not redistributed - run run_kaggle.py to re-create them)
+external_data/
+archive*/
+results/kaggle_dataset/*/explained/
+results/kaggle_dataset/*/undistorted/
+
+# Personal photos kept only locally (not published)
+data/
+results/iphone/IMG_6743_comparison.jpg
+
+# notebook outputs
+nb_results/

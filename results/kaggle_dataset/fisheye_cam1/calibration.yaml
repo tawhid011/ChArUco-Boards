@@ -1,0 +1,21 @@
+%YAML 1.2
+---
+image_width: 2448
+image_height: 2048
+camera_matrix: !!opencv-matrix
+   rows: 3
+   cols: 3
+   dt: d
+   data: [ 1059.3151619737966, 0., 1223.6216741268699, 0.,
+       1057.6910954863852, 1051.781233046454, 0., 0., 1. ]
+distortion_coefficients: !!opencv-matrix
+   rows: 1
+   cols: 4
+   dt: d
+   data: [ -0.037732647982488113, 0.0045269343277462779,
+       -0.0063655222358416459, 0.0027842182540110598 ]
+rms_reprojection_error: 0.18240210257003325
+distortion_model: fisheye
+num_images: 55
+coverage: 0.69999999999999996
+board: "5x5 squares, 6x6 markers, first id 156"
